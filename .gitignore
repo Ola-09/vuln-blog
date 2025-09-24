@@ -1,0 +1,25 @@
+# Ignore runtime data (do NOT commit actual vulnerable data)
+data/
+*.log
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+__pycache__/
+
+# Python virtualenvs
+venv/
+.env
+.env.*
+
+# OS files
+desktop.ini
+
+# Composer / Node / vendor (not used here but safe)
+node_modules/
+vendor/
